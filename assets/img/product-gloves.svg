@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Заглушка: перчатки «Зима»">
+  
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2a2a"/>
+      <stop offset=".55" stop-color="#181818"/>
+      <stop offset="1" stop-color="#0c0c0c"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="44%" r="58%">
+      <stop offset="0" stop-color="#9a9a9a" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#4a4a4a" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="46%" r="72%">
+      <stop offset=".52" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".72"/>
+    </radialGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#626262"/>
+      <stop offset=".42" stop-color="#3b3b3b"/>
+      <stop offset="1" stop-color="#222"/>
+    </linearGradient>
+    <linearGradient id="cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c4c4c"/>
+      <stop offset=".5" stop-color="#2c2c2c"/>
+      <stop offset="1" stop-color="#191919"/>
+    </linearGradient>
+    <linearGradient id="clothLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a7a7a"/>
+      <stop offset=".45" stop-color="#484848"/>
+      <stop offset="1" stop-color="#282828"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f2f2"/>
+      <stop offset=".28" stop-color="#9c9c9c"/>
+      <stop offset=".52" stop-color="#4d4d4d"/>
+      <stop offset=".76" stop-color="#bdbdbd"/>
+      <stop offset="1" stop-color="#e4e4e4"/>
+    </linearGradient>
+    <pattern id="checker" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#161616"/>
+      <rect width="20" height="20" fill="#e4e4e4"/>
+      <rect x="20" y="20" width="20" height="20" fill="#e4e4e4"/>
+    </pattern>
+    <pattern id="rib" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#2e2e2e"/>
+      <rect width="3" height="12" fill="#555"/>
+    </pattern>
+    <filter id="noise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="112" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g aria-hidden="true"><path d="M590 0 L740 0 L550 250 L400 250 Z" fill="#F2F2F2" opacity="0.035"/><path d="M618 0 L768 0 L578 250 L428 250 Z" fill="#F2F2F2" opacity="0.043"/><path d="M646 0 L796 0 L606 250 L456 250 Z" fill="#F2F2F2" opacity="0.051"/><path d="M674 0 L824 0 L634 250 L484 250 Z" fill="#F2F2F2" opacity="0.059"/><path d="M702 0 L852 0 L662 250 L512 250 Z" fill="#F2F2F2" opacity="0.067"/></g>
+  <text x="400" y="760" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="290"
+        fill="#F2F2F2" fill-opacity=".028" stroke="#F2F2F2" stroke-opacity=".10" stroke-width="2" letter-spacing="4">2112</text>
+  <ellipse cx="400" cy="470" rx="400" ry="470" fill="url(#spot)"/>
+  <g opacity=".12" stroke="#B0B0B0" stroke-width="1">
+    <path d="M56 0V1000M744 0V1000"/>
+    <path d="M0 86H800M0 920H800"/>
+  </g>
+  <g fill="#B0B0B0" opacity=".35">
+    <path d="M34 34h22v2H36v20h-2zM766 34h-22v2h20v20h2zM34 966h22v-2H36v-20h-2zM766 966h-22v-2h20v-20h2z"/>
+  </g>
+  <ellipse cx="400" cy="886" rx="300" ry="28" fill="#000" opacity="0.6" filter="url(#soft)"/>
+  
+    <g transform="translate(-10 22) scale(0.97)">
+  <g id="g1-glove">
+    <clipPath id="g1-cuff"><rect x="24" y="326" width="152" height="108" rx="14"/></clipPath>
+    <!-- пальцы -->
+    <rect x="14" y="46" width="38" height="160" rx="19" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <rect x="56" y="18" width="39" height="190" rx="19.5" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <rect x="99" y="30" width="39" height="180" rx="19.5" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <rect x="142" y="62" width="38" height="150" rx="19" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <!-- большой палец -->
+    <g transform="rotate(32 36 232)">
+      <rect x="-22" y="150" width="58" height="134" rx="29" fill="url(#cloth2)" stroke="#8a8a8a" stroke-width="3"/>
+      <path d="M-8 186 C2 206 4 232 0 256" fill="none" stroke="#a8a8a8" stroke-width="2" opacity=".4"/>
+    </g>
+    <!-- ладонь -->
+    <path d="M8 148 C4 124 20 112 38 122 L46 138 L148 138 L162 132 C184 140 196 176 196 220 L192 344 L10 344 L2 250 C-2 210 2 172 8 148 Z" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- швы -->
+    <path d="M44 140 C42 180 40 208 38 240 M158 142 C160 180 164 212 168 244" fill="none" stroke="#0e0e0e" stroke-width="3" opacity=".45"/>
+    <path d="M24 184 C60 172 140 172 178 184" fill="none" stroke="#b0b0b0" stroke-width="2.4" opacity=".32"/>
+    <!-- принт -->
+    
+    <text x="101" y="278" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="84" fill="#F0F0F0" letter-spacing="2">12</text>
+    <rect x="68" y="292" width="66" height="5" fill="#E4E4E4" opacity=".82"/>
+    <rect x="158" y="338" width="28" height="20" rx="3" fill="#141414" stroke="#9a9a9a" stroke-width="2"/>
+    <text x="172" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="10" fill="#DADADA">12R</text>
+    <!-- отражатель -->
+    <rect x="7" y="310" width="185" height="12" fill="#E4E4E4" opacity=".9"/>
+    <!-- манжета -->
+    <rect x="24" y="326" width="152" height="108" rx="14" fill="url(#cloth2)" stroke="#888" stroke-width="3.2"/>
+    <g clip-path="url(#g1-cuff)"><path d="M38.0 330 L38.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M49.0 330 L49.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M60.0 330 L60.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M71.0 330 L71.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M82.0 330 L82.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M93.0 330 L93.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M104.0 330 L104.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M115.0 330 L115.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M126.0 330 L126.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M137.0 330 L137.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M148.0 330 L148.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M159.0 330 L159.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M170.0 330 L170.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/></g>
+  </g></g>
+    <g transform="translate(810 22) scale(-0.97 0.97)">
+  <g id="g2-glove">
+    <clipPath id="g2-cuff"><rect x="24" y="326" width="152" height="108" rx="14"/></clipPath>
+    <!-- пальцы -->
+    <rect x="14" y="46" width="38" height="160" rx="19" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <rect x="56" y="18" width="39" height="190" rx="19.5" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <rect x="99" y="30" width="39" height="180" rx="19.5" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <rect x="142" y="62" width="38" height="150" rx="19" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3"/>
+    <!-- большой палец -->
+    <g transform="rotate(32 36 232)">
+      <rect x="-22" y="150" width="58" height="134" rx="29" fill="url(#cloth2)" stroke="#8a8a8a" stroke-width="3"/>
+      <path d="M-8 186 C2 206 4 232 0 256" fill="none" stroke="#a8a8a8" stroke-width="2" opacity=".4"/>
+    </g>
+    <!-- ладонь -->
+    <path d="M8 148 C4 124 20 112 38 122 L46 138 L148 138 L162 132 C184 140 196 176 196 220 L192 344 L10 344 L2 250 C-2 210 2 172 8 148 Z" fill="url(#cloth)" stroke="#8a8a8a" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- швы -->
+    <path d="M44 140 C42 180 40 208 38 240 M158 142 C160 180 164 212 168 244" fill="none" stroke="#0e0e0e" stroke-width="3" opacity=".45"/>
+    <path d="M24 184 C60 172 140 172 178 184" fill="none" stroke="#b0b0b0" stroke-width="2.4" opacity=".32"/>
+    <!-- принт -->
+    <g transform="translate(202 0) scale(-1 1)">
+    <text x="101" y="278" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="84" fill="#F0F0F0" letter-spacing="2">12</text>
+    <rect x="68" y="292" width="66" height="5" fill="#E4E4E4" opacity=".82"/>
+    <rect x="158" y="338" width="28" height="20" rx="3" fill="#141414" stroke="#9a9a9a" stroke-width="2"/>
+    <text x="172" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="10" fill="#DADADA">12R</text></g>
+    <!-- отражатель -->
+    <rect x="7" y="310" width="185" height="12" fill="#E4E4E4" opacity=".9"/>
+    <!-- манжета -->
+    <rect x="24" y="326" width="152" height="108" rx="14" fill="url(#cloth2)" stroke="#888" stroke-width="3.2"/>
+    <g clip-path="url(#g2-cuff)"><path d="M38.0 330 L38.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M49.0 330 L49.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M60.0 330 L60.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M71.0 330 L71.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M82.0 330 L82.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M93.0 330 L93.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M104.0 330 L104.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M115.0 330 L115.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M126.0 330 L126.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M137.0 330 L137.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M148.0 330 L148.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M159.0 330 L159.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/><path d="M170.0 330 L170.0 432" stroke="#b0b0b0" stroke-width="1.6" opacity="0.32"/></g>
+  </g></g>
+  <text x="400" y="912" text-anchor="middle" font-family="'Arial Narrow', Arial, sans-serif" font-weight="700" font-size="17" letter-spacing="5" fill="#B0B0B0" opacity=".68">ПЕРЧАТКИ / УТЕПЛЁННЫЕ</text>
+  
+  <rect width="800" height="1000" fill="url(#vignette)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#B0B0B0">
+    <text x="52" y="948" font-size="13" letter-spacing="3" opacity=".72">12-ЫЙ РЭЙСИНГ / ЗИМА 26</text>
+    <text x="52" y="970" font-size="11" letter-spacing="2.2" opacity=".38">12R / WINTER SERIES</text>
+    <text x="748" y="948" text-anchor="end" font-size="13" letter-spacing="2.5" opacity=".72">11 / 12</text>
+    <text x="748" y="970" text-anchor="end" font-size="11" letter-spacing="2.2" opacity=".38">ГАРАЖ 2112</text>
+  </g>
+  <rect width="800" height="1000" fill="#808080" filter="url(#noise)" opacity=".16" style="mix-blend-mode:overlay"/>
+</svg>

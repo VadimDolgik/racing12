@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Заглушка: ремень «Гараж»">
+  
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#363636"/>
+      <stop offset=".55" stop-color="#181818"/>
+      <stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="44%" r="58%">
+      <stop offset="0" stop-color="#9a9a9a" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#4a4a4a" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="46%" r="72%">
+      <stop offset=".52" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".72"/>
+    </radialGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#626262"/>
+      <stop offset=".42" stop-color="#3b3b3b"/>
+      <stop offset="1" stop-color="#222"/>
+    </linearGradient>
+    <linearGradient id="cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c4c4c"/>
+      <stop offset=".5" stop-color="#2c2c2c"/>
+      <stop offset="1" stop-color="#191919"/>
+    </linearGradient>
+    <linearGradient id="clothLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a7a7a"/>
+      <stop offset=".45" stop-color="#484848"/>
+      <stop offset="1" stop-color="#282828"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f2f2"/>
+      <stop offset=".28" stop-color="#9c9c9c"/>
+      <stop offset=".52" stop-color="#4d4d4d"/>
+      <stop offset=".76" stop-color="#bdbdbd"/>
+      <stop offset="1" stop-color="#e4e4e4"/>
+    </linearGradient>
+    <pattern id="checker" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#161616"/>
+      <rect width="20" height="20" fill="#e4e4e4"/>
+      <rect x="20" y="20" width="20" height="20" fill="#e4e4e4"/>
+    </pattern>
+    <pattern id="rib" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#2e2e2e"/>
+      <rect width="3" height="12" fill="#555"/>
+    </pattern>
+    <filter id="noise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="123" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g aria-hidden="true"><path d="M590 0 L740 0 L550 250 L400 250 Z" fill="#F2F2F2" opacity="0.035"/><path d="M618 0 L768 0 L578 250 L428 250 Z" fill="#F2F2F2" opacity="0.043"/><path d="M646 0 L796 0 L606 250 L456 250 Z" fill="#F2F2F2" opacity="0.051"/><path d="M674 0 L824 0 L634 250 L484 250 Z" fill="#F2F2F2" opacity="0.059"/><path d="M702 0 L852 0 L662 250 L512 250 Z" fill="#F2F2F2" opacity="0.067"/></g>
+  <text x="400" y="760" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="540"
+        fill="#F2F2F2" fill-opacity=".028" stroke="#F2F2F2" stroke-opacity=".10" stroke-width="2" letter-spacing="4">12</text>
+  <ellipse cx="400" cy="470" rx="400" ry="470" fill="url(#spot)"/>
+  <g opacity=".12" stroke="#B0B0B0" stroke-width="1">
+    <path d="M56 0V1000M744 0V1000"/>
+    <path d="M0 86H800M0 920H800"/>
+  </g>
+  <g fill="#B0B0B0" opacity=".35">
+    <path d="M34 34h22v2H36v20h-2zM766 34h-22v2h20v20h2zM34 966h22v-2H36v-20h-2zM766 966h-22v-2h20v-20h2z"/>
+  </g>
+  <ellipse cx="400" cy="886" rx="300" ry="28" fill="#000" opacity="0.6" filter="url(#soft)"/>
+  <g transform="translate(0 60) scale(1)">
+  <g id="bg">
+    <!-- тень ремня -->
+    <path d="M156 404 C246 318 362 330 430 438 C494 542 592 596 690 522" fill="none" stroke="#000" stroke-width="86" stroke-linecap="butt" opacity=".38" transform="translate(8 14)"/>
+    <!-- ремень -->
+    <path d="M156 404 C246 318 362 330 430 438 C494 542 592 596 690 522" fill="none" stroke="#161616" stroke-width="80" stroke-linecap="butt"/>
+    <path d="M156 404 C246 318 362 330 430 438 C494 542 592 596 690 522" fill="none" stroke="#303030" stroke-width="70" stroke-linecap="butt"/>
+    <path d="M156 404 C246 318 362 330 430 438 C494 542 592 596 690 522" fill="none" stroke="#4a4a4a" stroke-width="28" stroke-linecap="butt" opacity=".45"/>
+    <path d="M156 404 C246 318 362 330 430 438 C494 542 592 596 690 522" fill="none" stroke="#B0B0B0" stroke-width="2.6" stroke-dasharray="9 7" opacity=".65" transform="translate(-24 -8)"/>
+    <path d="M156 404 C246 318 362 330 430 438 C494 542 592 596 690 522" fill="none" stroke="#B0B0B0" stroke-width="2.6" stroke-dasharray="9 7" opacity=".5" transform="translate(24 8)"/>
+    <!-- тиснение 2112 -->
+    <g transform="translate(420 488) rotate(42)">
+      <text x="0" y="0" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="54" fill="#A6A6A6" opacity=".7" letter-spacing="2">2112</text>
+    </g>
+    <g transform="translate(268 390) rotate(-30)">
+      <text x="0" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#BDBDBD" opacity=".65">12R / GARAGE</text>
+    </g>
+    <!-- дырки -->
+    <g fill="#0d0d0d" stroke="#9a9a9a" stroke-width="2">
+      <ellipse cx="592" cy="558" rx="7" ry="12" transform="rotate(22 592 558)"/>
+      <ellipse cx="623" cy="552" rx="7" ry="12" transform="rotate(22 623 552)"/>
+      <ellipse cx="653" cy="539" rx="7" ry="12" transform="rotate(22 653 539)"/>
+    </g>
+    <!-- пряжка слева -->
+    <g transform="translate(152 400) rotate(-30)">
+      <rect x="-88" y="-68" width="176" height="136" rx="20" fill="url(#metal)" stroke="#EDEDED" stroke-width="3"/>
+      <rect x="-70" y="-50" width="140" height="100" rx="10" fill="none" stroke="#3a3a3a" stroke-width="3"/>
+      <text x="0" y="24" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="68" fill="#202020" letter-spacing="1">12</text>
+      <path d="M88 0 H154" stroke="#DADADA" stroke-width="11" stroke-linecap="round"/>
+      <path d="M88 0 H154" stroke="#5c5c5c" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="-55" cy="38" r="4.5" fill="#2b2b2b"/><circle cx="55" cy="38" r="4.5" fill="#2b2b2b"/>
+    </g>
+    <!-- кончик ремня -->
+    <path d="M686 524 L724 500 L748 540 L712 566 Z" fill="#2b2b2b" stroke="#7e7e7e" stroke-width="3"/>
+  </g></g>
+  <text x="400" y="912" text-anchor="middle" font-family="'Arial Narrow', Arial, sans-serif" font-weight="700" font-size="17" letter-spacing="5" fill="#B0B0B0" opacity=".68">РЕМЕНЬ / КОЖА · ФУРНИТУРА ГРАФИТ</text>
+  
+  <rect width="800" height="1000" fill="url(#vignette)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#B0B0B0">
+    <text x="52" y="948" font-size="13" letter-spacing="3" opacity=".72">12-ЫЙ РЭЙСИНГ / ЗИМА 26</text>
+    <text x="52" y="970" font-size="11" letter-spacing="2.2" opacity=".38">12R / WINTER SERIES</text>
+    <text x="748" y="948" text-anchor="end" font-size="13" letter-spacing="2.5" opacity=".72">12 / 12</text>
+    <text x="748" y="970" text-anchor="end" font-size="11" letter-spacing="2.2" opacity=".38">ГАРАЖ 2112</text>
+  </g>
+  <rect width="800" height="1000" fill="#808080" filter="url(#noise)" opacity=".16" style="mix-blend-mode:overlay"/>
+</svg>

@@ -1,0 +1,9 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Local preview junk
+assets/_src/sheet-*
+assets/_src/*-grid.jpg

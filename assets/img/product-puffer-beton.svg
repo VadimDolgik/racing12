@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Заглушка: пуховик">
+  
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#282828"/>
+      <stop offset=".55" stop-color="#181818"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="44%" r="58%">
+      <stop offset="0" stop-color="#9a9a9a" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#4a4a4a" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="46%" r="72%">
+      <stop offset=".52" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".72"/>
+    </radialGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#626262"/>
+      <stop offset=".42" stop-color="#3b3b3b"/>
+      <stop offset="1" stop-color="#222"/>
+    </linearGradient>
+    <linearGradient id="cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c4c4c"/>
+      <stop offset=".5" stop-color="#2c2c2c"/>
+      <stop offset="1" stop-color="#191919"/>
+    </linearGradient>
+    <linearGradient id="clothLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a7a7a"/>
+      <stop offset=".45" stop-color="#484848"/>
+      <stop offset="1" stop-color="#282828"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f2f2"/>
+      <stop offset=".28" stop-color="#9c9c9c"/>
+      <stop offset=".52" stop-color="#4d4d4d"/>
+      <stop offset=".76" stop-color="#bdbdbd"/>
+      <stop offset="1" stop-color="#e4e4e4"/>
+    </linearGradient>
+    <pattern id="checker" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#161616"/>
+      <rect width="20" height="20" fill="#e4e4e4"/>
+      <rect x="20" y="20" width="20" height="20" fill="#e4e4e4"/>
+    </pattern>
+    <pattern id="rib" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#2e2e2e"/>
+      <rect width="3" height="12" fill="#555"/>
+    </pattern>
+    <filter id="noise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="63" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g aria-hidden="true"><path d="M590 0 L740 0 L550 250 L400 250 Z" fill="#F2F2F2" opacity="0.035"/><path d="M618 0 L768 0 L578 250 L428 250 Z" fill="#F2F2F2" opacity="0.043"/><path d="M646 0 L796 0 L606 250 L456 250 Z" fill="#F2F2F2" opacity="0.051"/><path d="M674 0 L824 0 L634 250 L484 250 Z" fill="#F2F2F2" opacity="0.059"/><path d="M702 0 L852 0 L662 250 L512 250 Z" fill="#F2F2F2" opacity="0.067"/></g>
+  <text x="400" y="740" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="560"
+        fill="#F2F2F2" fill-opacity=".028" stroke="#F2F2F2" stroke-opacity=".10" stroke-width="2" letter-spacing="4">12</text>
+  <ellipse cx="400" cy="470" rx="400" ry="470" fill="url(#spot)"/>
+  <g opacity=".12" stroke="#B0B0B0" stroke-width="1">
+    <path d="M56 0V1000M744 0V1000"/>
+    <path d="M0 86H800M0 920H800"/>
+  </g>
+  <g fill="#B0B0B0" opacity=".35">
+    <path d="M34 34h22v2H36v20h-2zM766 34h-22v2h20v20h2zM34 966h22v-2H36v-20h-2zM766 966h-22v-2h20v-20h2z"/>
+  </g>
+  <ellipse cx="400" cy="892" rx="300" ry="28" fill="#000" opacity="0.62" filter="url(#soft)"/>
+  <g transform="translate(0 24) scale(0.98)">
+  <g id="pfb">
+    <path d="M292 288 C254 280 220 300 206 338 L116 590 C106 626 126 662 162 676 L198 684 C230 690 252 670 258 638 L284 520 L302 420 Z" fill="url(#cloth)" stroke="#7a7a7a" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M292 288 C254 280 220 300 206 338 L116 590 C106 626 126 662 162 676 L198 684 C230 690 252 670 258 638 L284 520 L302 420 Z" transform="translate(800 0) scale(-1 1)" fill="url(#cloth2)" stroke="#7a7a7a" stroke-width="3.5" stroke-linejoin="round"/>
+    <g clip-path="url(#pfb-sl)"><path d="M90 384 C150 358 230 362 300 394" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 392 C150 366 230 370 300 402" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 442 C150 416 230 420 300 452" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 450 C150 424 230 428 300 460" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 500 C150 474 230 478 300 510" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 508 C150 482 230 486 300 518" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 558 C150 532 230 536 300 568" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 566 C150 540 230 544 300 576" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 616 C150 590 230 594 300 626" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 624 C150 598 230 602 300 634" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/></g>
+    <g transform="translate(800 0) scale(-1 1)" clip-path="url(#pfb-sl)"><path d="M90 384 C150 358 230 362 300 394" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 392 C150 366 230 370 300 402" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 442 C150 416 230 420 300 452" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 450 C150 424 230 428 300 460" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 500 C150 474 230 478 300 510" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 508 C150 482 230 486 300 518" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 558 C150 532 230 536 300 568" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 566 C150 540 230 544 300 576" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/><path d="M90 616 C150 590 230 594 300 626" fill="none" stroke="#8a8a8a" stroke-width="2.2" opacity=".7"/><path d="M90 624 C150 598 230 602 300 634" fill="none" stroke="#0c0c0c" stroke-width="3.6" opacity=".38"/></g>
+    <path d="M138 652 C152 676 182 682 204 672 L238 688 C224 712 184 712 158 698 L122 676 Z" fill="#2a2a2a" stroke="#777" stroke-width="2.5"/>
+    <path d="M662 652 C648 676 618 682 596 672 L562 688 C576 712 616 712 642 698 L678 676 Z" fill="#2a2a2a" stroke="#777" stroke-width="2.5"/>
+    <rect x="472" y="512" width="240" height="54" fill="url(#checker)" clip-path="url(#pfb-sr)" opacity=".94" transform="rotate(24 700 545)"/>
+    <g transform="rotate(26 180.0 672.5)"><rect x="140" y="668" width="80" height="9" fill="#E4E4E4" opacity=".92"/><rect x="140" y="677" width="80" height="3" fill="#8C8C8C" opacity=".55"/></g>
+    <g transform="rotate(-26 620.0 672.5)"><rect x="580" y="668" width="80" height="9" fill="#E4E4E4" opacity=".92"/><rect x="580" y="677" width="80" height="3" fill="#8C8C8C" opacity=".55"/></g>
+    <!-- капюшон сзади -->
+    <path d="M308 300 C300 220 348 176 400 176 C452 176 500 220 492 300 C462 336 432 350 400 350 C368 350 338 336 308 300 Z" fill="url(#cloth2)" stroke="#7a7a7a" stroke-width="3.5"/>
+    <path d="M400 190 V338" stroke="#8a8a8a" stroke-width="2.2" opacity=".55"/>
+    <path d="M336 300 C356 322 444 322 464 300" fill="none" stroke="#9a9a9a" stroke-width="2" opacity=".5"/>
+    <!-- корпус -->
+    <path d="M292 286 C340 254 460 254 508 286 L574 366 L582 510 L584 724 C490 754 310 754 216 724 L218 510 L226 366 Z" fill="url(#cloth)" stroke="#7a7a7a" stroke-width="3.8" stroke-linejoin="round"/>
+    <g clip-path="url(#pfb-body)">
+      <path d="M214 360 C330 382 470 382 586 360" fill="none" stroke="#8a8a8a" stroke-width="2.4" opacity=".72"/><path d="M214 368 C330 390 470 390 586 368" fill="none" stroke="#0c0c0c" stroke-width="4" opacity=".42"/><path d="M214 424 C330 446 470 446 586 424" fill="none" stroke="#8a8a8a" stroke-width="2.4" opacity=".72"/><path d="M214 432 C330 454 470 454 586 432" fill="none" stroke="#0c0c0c" stroke-width="4" opacity=".42"/><path d="M214 488 C330 510 470 510 586 488" fill="none" stroke="#8a8a8a" stroke-width="2.4" opacity=".72"/><path d="M214 496 C330 518 470 518 586 496" fill="none" stroke="#0c0c0c" stroke-width="4" opacity=".42"/><path d="M214 552 C330 574 470 574 586 552" fill="none" stroke="#8a8a8a" stroke-width="2.4" opacity=".72"/><path d="M214 560 C330 582 470 582 586 560" fill="none" stroke="#0c0c0c" stroke-width="4" opacity=".42"/><path d="M214 616 C330 638 470 638 586 616" fill="none" stroke="#8a8a8a" stroke-width="2.4" opacity=".72"/><path d="M214 624 C330 646 470 646 586 624" fill="none" stroke="#0c0c0c" stroke-width="4" opacity=".42"/><path d="M214 680 C330 702 470 702 586 680" fill="none" stroke="#8a8a8a" stroke-width="2.4" opacity=".72"/><path d="M214 688 C330 710 470 710 586 688" fill="none" stroke="#0c0c0c" stroke-width="4" opacity=".42"/>
+      <path d="M280 300 C254 430 250 570 250 716" fill="none" stroke="#bdbdbd" stroke-width="4" opacity=".2"/>
+    </g>
+    <path d="M284 330 C330 346 470 346 516 330" fill="none" stroke="#0c0c0c" stroke-width="5" opacity=".4"/>
+    <!-- большой принт -->
+    <g transform="rotate(-2 400 500)">
+      <path d="M250 388 C320 400 480 400 550 388 M260 408 C330 420 470 420 540 408" fill="none" stroke="#EDEDED" stroke-width="6" opacity=".55"/>
+      <text x="400" y="620" text-anchor="middle" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="220" fill="#F0F0F0" letter-spacing="2">12</text>
+      <text x="402" y="664" text-anchor="middle" font-family="'Arial Narrow', Arial, sans-serif" font-weight="700" font-size="30" letter-spacing="7" fill="#E0E0E0">РЭЙСИНГ</text>
+      <rect x="300" y="678" width="204" height="7" fill="#EDEDED" opacity=".9"/>
+      <text x="402" y="716" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" letter-spacing="5" fill="#BDBDBD">№ 2112</text>
+    </g>
+  </g></g>
+  
+  <rect width="800" height="1000" fill="url(#vignette)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#B0B0B0">
+    <text x="52" y="948" font-size="13" letter-spacing="3" opacity=".72">12-ЫЙ РЭЙСИНГ / ЗИМА 26</text>
+    <text x="52" y="970" font-size="11" letter-spacing="2.2" opacity=".38">12R / WINTER SERIES</text>
+    <text x="748" y="948" text-anchor="end" font-size="13" letter-spacing="2.5" opacity=".72">06 / 12</text>
+    <text x="748" y="970" text-anchor="end" font-size="11" letter-spacing="2.2" opacity=".38">ГАРАЖ 2112</text>
+  </g>
+  <rect width="800" height="1000" fill="#808080" filter="url(#noise)" opacity=".16" style="mix-blend-mode:overlay"/>
+</svg>
